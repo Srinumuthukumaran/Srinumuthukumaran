@@ -8,7 +8,7 @@
 
 # Hi, I'm Srinu Muthu Kumaran B I
 
-### 🚀 Java Backend Developer | Spring Boot | Cybersecurity Enthusiast
+### Java Backend Developer | Spring Boot | Cybersecurity Enthusiast
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Java+Backend+Developer;REST+APIs+and+Microservices;300%2B+DSA+Problems+Solved;CSE+Student" alt="Typing animation" />
 
@@ -23,14 +23,14 @@
 
 ---
 
-## 👨‍💻 About Me
+##  About Me
 
-- 🎓 **Computer Science and Engineering** student at **Dr. N.G.P. Institute of Technology** (Class of 2028)
-- 💡 **Interests:** Java backend, full stack development, AI integration, cybersecurity and Linux
-- 🧩 **Problem solving:** 300+ DSA problems on LeetCode 
+-  **Computer Science and Engineering** student at **Dr. N.G.P. Institute of Technology** (Class of 2028)
+-  **Interests:** Java backend, full stack development, AI integration, cybersecurity and Linux
+-  **Problem solving:** 300+ DSA problems on LeetCode 
 ---
 
-## 🛠️ Technical Skills
+##  Technical Skills
 
 <table>
   <tr>
@@ -90,18 +90,18 @@
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
-### 📚 1. LearnSphere: Multi-Domain Learning Platform
+###  1. LearnSphere: Multi-Domain Learning Platform
 A full-stack platform delivering topic-wise learning content across academic domains, with JWT authentication, admin content management, video integration, notes, search, bookmarks and progress tracking.
 - **Tech Stack:** `React` • `Spring Boot` • `MySQL` • `YouTube Data API`
 
-### 🎓 2. Student Management System
+###  2. Student Management System
 A full-stack application with complete CRUD functionality for managing student records.
 - **Tech Stack:** `Java` • `Spring Boot` • `MySQL` • `HTML` • `CSS`
 ---
 
-## 🎓 Education
+##  Education
 
 **Dr. N.G.P. Institute of Technology**  
 *Bachelor of Engineering in Computer Science and Engineering*
@@ -110,7 +110,7 @@ A full-stack application with complete CRUD functionality for managing student r
 
 ---
 
-## 🐍 GitHub Contribution Snake
+##  GitHub Contribution Snake
 
 <div align="center">
   <picture>
@@ -123,7 +123,7 @@ A full-stack application with complete CRUD functionality for managing student r
 ---
 
 
-## 🧩 LeetCode Profile
+##  LeetCode Profile
 
 <div align="center">
   <a href="https://leetcode.com/u/srinumuthukumaran/">
@@ -133,7 +133,7 @@ A full-stack application with complete CRUD functionality for managing student r
 
 ---
 
-## 🤝 Connect With Me
+## Connect With Me
 
 <p align="center">
   <a href="https://linkedin.com/in/srinumuthukumaran"><img src="https://img.shields.io/badge/LinkedIn-Srinu_Muthu_Kumaran-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
