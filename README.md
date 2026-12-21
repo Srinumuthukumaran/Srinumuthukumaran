@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./assets/header-animation.svg" width="100%" alt="Code. Build. Deploy." />
+<img src="./header-animation.svg" width="100%" alt="Code. Build. Deploy." />
 
 <br/><br/>
 
-<img src="./assets/profile-frame.svg" width="190" alt="Srinu Muthu Kumaran B I" />
+<img src="./profile-frame.svg" width="190" alt="Srinu Muthu Kumaran B I" />
 
 # 👋 Hi, I'm Srinu Muthu Kumaran B I
 
