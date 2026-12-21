@@ -98,18 +98,9 @@
 A full-stack platform delivering topic-wise learning content across academic domains, with JWT authentication, admin content management, video integration, notes, search, bookmarks and progress tracking.
 - **Tech Stack:** `React` • `Spring Boot` • `MySQL` • `YouTube Data API`
 
-### 🔍 2. CrimeGPT: Conversational Crime Analytics
-An AI-powered conversational crime analytics platform developed at Datathon 2026.
-- **Tech Stack:** `FastAPI` • `LangGraph` • `PostgreSQL` • `React`
-
-### 🎓 3. Student Management System
+### 🎓 2. Student Management System
 A full-stack application with complete CRUD functionality for managing student records.
 - **Tech Stack:** `Java` • `Spring Boot` • `MySQL` • `HTML` • `CSS`
-
-### 🛡️ 4. Port Scanner
-A network port scanning tool.
-- **Tech Stack:** `Python`
-
 ---
 
 ## 🎓 Education
@@ -118,15 +109,6 @@ A network port scanning tool.
 *Bachelor of Engineering in Computer Science and Engineering*
 - **Duration:** 2024 – 2028
 - **CGPA:** **8.14**
-
----
-
-## 💼 Experience
-
-### Cybersecurity Intern
-**Ether Infotech**
-- Gained practical knowledge of cybersecurity fundamentals and security practices.
-- Used Nmap, port scanning and Wireshark for network analysis and monitoring.
 
 ---
 
