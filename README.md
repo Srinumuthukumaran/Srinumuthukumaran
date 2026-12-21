@@ -137,7 +137,7 @@ A full-stack application with complete CRUD functionality for managing student r
 
 <div align="center">
   <a href="https://leetcode.com/u/srinumuthukumaran/">
-    <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE?theme=nord&font=baloo" alt="LeetCode Stats" />
+    <img src="https://leetcard.jacoblin.cool/srinumuthukumaran?theme=nord&font=baloo" alt="LeetCode Stats" />
   </a>
 </div>
 
