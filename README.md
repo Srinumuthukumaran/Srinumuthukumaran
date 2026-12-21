@@ -6,7 +6,7 @@
 
 <img src="./profile-frame.svg" width="190" alt="Srinu Muthu Kumaran B I" />
 
-# Hi, I'm Srinu Muthu Kumaran B I
+# Hi, I'm SRINU MUTHU KUMARAN B I
 
 ### Java Backend Developer | Spring Boot | Cybersecurity Enthusiast
 
