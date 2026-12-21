@@ -154,7 +154,7 @@ A network port scanning tool.
 ## 🧩 LeetCode Profile
 
 <div align="center">
-  <a href="https://leetcode.com/u/YOUR_LEETCODE/">
+  <a href="https://leetcode.com/u/srinumuthukumaran/">
     <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE?theme=nord&font=baloo" alt="LeetCode Stats" />
   </a>
 </div>
