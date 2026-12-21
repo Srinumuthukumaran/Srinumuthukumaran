@@ -6,11 +6,11 @@
 
 <img src="./profile-frame.svg" width="190" alt="Srinu Muthu Kumaran B I" />
 
-# 👋 Hi, I'm Srinu Muthu Kumaran B I
+# Hi, I'm Srinu Muthu Kumaran B I
 
 ### 🚀 Java Backend Developer | Spring Boot | Cybersecurity Enthusiast
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Java+Backend+Developer;REST+APIs+and+Microservices;330%2B+DSA+Problems+Solved;CSE+Student" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Java+Backend+Developer;REST+APIs+and+Microservices;300%2B+DSA+Problems+Solved;CSE+Student" alt="Typing animation" />
 
 <p>
   <a href="https://linkedin.com/in/srinumuthukumaran"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -27,9 +27,7 @@
 
 - 🎓 **Computer Science and Engineering** student at **Dr. N.G.P. Institute of Technology** (Class of 2028)
 - 💡 **Interests:** Java backend, full stack development, AI integration, cybersecurity and Linux
-- 🧩 **Problem solving:** 330+ DSA problems on LeetCode and GeeksforGeeks
-- 🛠️ **Builder:** REST APIs, microservices, real-time apps, payment integration and concurrency-safe transactions
-
+- 🧩 **Problem solving:** 300+ DSA problems on LeetCode 
 ---
 
 ## 🛠️ Technical Skills
