@@ -140,7 +140,7 @@ A full-stack application with complete CRUD functionality for managing student r
   &nbsp;
   <a href="https://github.com/Srinumuthukumaran"><img src="https://img.shields.io/badge/GitHub-Srinumuthukumaran-0B3D91?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   &nbsp;
-  <a href="https://leetcode.com/u/YOUR_LEETCODE/"><img src="https://img.shields.io/badge/LeetCode-Profile-1D4ED8?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
+  <a href="https://leetcode.com/u/srinumuthukumaran/"><img src="https://img.shields.io/badge/LeetCode-Profile-1D4ED8?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
   &nbsp;
   <a href="mailto:srinumuthukumaran@gmail.com"><img src="https://img.shields.io/badge/Email-srinumuthukumaran@gmail.com-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   &nbsp;
