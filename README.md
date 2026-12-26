@@ -4,7 +4,7 @@
 
 <br/><br/>
 
-<img src="./profile-frame.svg" width="190" alt="Srinu Muthu Kumaran B I" />
+<img src="./profile-frame.svg?v=2" width="190" alt="Srinu Muthu Kumaran B I" />
 
 # Hi, I'm SRINU MUTHU KUMARAN B I
 
