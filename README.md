@@ -60,7 +60,6 @@
     <td width="25%"><strong>Cybersecurity</strong></td>
     <td>
       <img src="https://img.shields.io/badge/Penteration Testing-1D4ED8?style=flat-square" alt="Penetration Testing"/>
-      <img src="https://img.shields.io/badge/information gathering-1D4ED8?style=flat-square&logo=information gathering&logoColor=white" alt="Information Gathering"/>
     </td>
   </tr>
   <tr>
