@@ -10,7 +10,7 @@
 
 ### Java Backend Developer | Spring Boot | Cybersecurity Enthusiast
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Java+Backend+Developer;REST+APIs+and+Microservices;300%2B+DSA+Problems+Solved;CSE+Student" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Java+Backend+Developer;REST+APIs;300%2B+DSA+Problems+Solved;CSE+Student" alt="Typing animation" />
 
 <p>
   <a href="https://linkedin.com/in/srinumuthukumaran"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
