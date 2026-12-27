@@ -38,8 +38,6 @@
     <td>
       <img src="https://img.shields.io/badge/Java-1D4ED8?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
       <img src="https://img.shields.io/badge/Python-1D4ED8?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-      <img src="https://img.shields.io/badge/C-1D4ED8?style=flat-square&logo=c&logoColor=white" alt="C"/>
-      <img src="https://img.shields.io/badge/JavaScript-1D4ED8?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"/>
     </td>
   </tr>
   <tr>
@@ -48,7 +46,6 @@
       <img src="https://img.shields.io/badge/HTML-1D4ED8?style=flat-square&logo=html5&logoColor=white" alt="HTML"/>
       <img src="https://img.shields.io/badge/CSS-1D4ED8?style=flat-square&logo=css&logoColor=white" alt="CSS"/>
       <img src="https://img.shields.io/badge/JavaScript-1D4ED8?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"/>
-      <img src="https://img.shields.io/badge/React-1D4ED8?style=flat-square&logo=react&logoColor=white" alt="React"/>
     </td>
   </tr>
   <tr>
